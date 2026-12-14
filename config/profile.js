@@ -11,18 +11,18 @@
 const profile = {
   // ── 1. Basics & Hero ──────────────────────────────────────────────────────
   basics: {
-    name: 'Timothy Capulong',
+    name: 'Ariel Capulong',
     firstName: 'Timothy',
-    handle: '@atemmmc_',
-    greeting: "Hey, I'm Timothy.",
-    headlineLines: ['I build custom web apps', 'software and tools.'],
-    bio: 'Software developer focused on clean interfaces, reliable Node.js backends, and practical products. I care about simplicity, fast experiences, and learning something useful every week.',
-    roles: ['Developer', 'Builder', 'Lifelong Learner'],
+    // handle: '@atemmmc_',
+    greeting: "Hey, I'm Riel.",
+    headlineLines: ['I build custom web app', 'solutions and tools.'],
+    bio: 'Web App developer focused on clean interfaces, reliable Node.js backends, and practical products. I care about simplicity, fast experiences, and providing solutions to everyday problems.',
+    roles: ['Developer', 'Builder', 'Learner'],
     location: 'Manila, PH',
-    availability: 'Open to full-time roles & select collaborations',
+    availability: 'Open to full-time roles & commissions',
     email: 'temcapulong@gmail.com',
     website: 'atem.com',
-    primaryCta: 'See my work',
+    primaryCta: 'Projects',
     secondaryCta: 'Say hello',
   },
 
@@ -30,130 +30,130 @@ const profile = {
   socials: [
     { label: 'GitHub', href: 'https://github.com/timothy1430', handle: 'github.com/timothy1430' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/timothy-capulong-324289404/', handle: 'linkedin.com/in/timothy-capulong-324289404/' },
-    { label: 'X / Twitter', href: 'https://x.com/yourusername', handle: '@yourusername' },
   ],
 
   // ── 3. Projects ───────────────────────────────────────────────────────────
   projects: [
     {
-      id: 'pulse-notes',
+      id: 'qr-registration-System',
       category: 'Web App',
       index: '01',
-      title: 'Pulse Notes',
+      title: 'QR Registration System',
       year: '2026',
       featured: true,
       summary:
-        'A keyboard-first personal knowledge workspace with instant full-text search, markdown shortcuts, and offline sync.',
+        'A Registration System built for events that generates a QR Code that acts as the registrants pass/ticket.',
       problem:
-        'Most note apps feel bloated when you just want to capture ideas quickly and retrieve them in milliseconds.',
+        'Manual registration with pen and paper was too costly and inefficient for the events management company.',
       approach:
-        'Built a lightweight React editor backed by an Express REST API with debounced autosave, fuzzy search indexing, and clean keyboard navigation.',
+        'Built a Registration System that generates QR Codes which gets sent to the attendees emails which acts as a ticket/pass.',
       impact:
-        'Sub-40ms local search across 2,000+ notes and used daily as my personal study and project notebook.',
-      tech: ['React', 'Node.js', 'Express', 'CSS Variables'],
-      liveUrl: 'https://example.com/pulse-notes',
-      repoUrl: 'https://github.com/yourusername/pulse-notes',
+        'Improved the flow of registering and checking in to the events handled by the company.',
+      tech: ['MySQL','Express', 'Node.js', 'React',],
     },
     {
-      id: 'budget-canvas',
+      id: 'kt-inventory-system',
       category: 'Full-Stack',
       index: '02',
-      title: 'Ledgerlight',
-      year: '2025',
+      title: 'KTIS',
+      year: '2026',
       featured: true,
       summary:
-        'Minimal personal finance tracker designed around monthly envelopes, clean cash-flow summaries, and CSV export.',
+        'Developed an Inventory System for a restaurant.',
       problem:
-        'Spreadsheets work well until entering daily expenses on mobile becomes a chore and trends get hard to spot.',
+        'The restaurant was using legacy excel spreadsheets that were too big to maintain and track.',
       approach:
-        'Designed a distraction-free expense entry flow with category rules, recurring bills, and clean monthly digests.',
+        'Designed an user-friendly and fast inventory system to modernize business process.',
       impact:
-        'Cut weekly budget review time from 45 minutes to under 5 minutes with zero third-party ad tracking.',
-      tech: ['React', 'Express', 'REST API', 'Recharts'],
-      liveUrl: 'https://example.com/ledgerlight',
-      repoUrl: 'https://github.com/yourusername/ledgerlight',
+        'Monitoring their inventory process was streamlined and made efficient.',
+      tech: ['MySQL','Express', 'Node.js', 'React',],
+      // liveUrl: 'https://example.com/ledgerlight',
+      // repoUrl: 'https://github.com/yourusername/ledgerlight',
     },
     {
-      id: 'snippet-shelf',
-      category: 'Developer Tool',
+      id: 'e-commerce',
+      category: 'Freelance',
       index: '03',
-      title: 'Snippet Shelf',
-      year: '2025',
+      title: 'Art of Kavius E-Commerce',
+      year: '2026',
       featured: true,
       summary:
-        'A clean command-line and web organizer for reusable shell scripts, SQL queries, and API templates.',
+        'A shopify like e-commerce web app that acts as a online shop and a personal website for a arts and crafts client.',
       problem:
-        'Useful scripts and one-liners constantly got lost across Slack messages, gists, and old repositories.',
+        'Client was using manual encoding through google forms and google sheets and decided to make a website for them.',
       approach:
-        'Created a tagged JSON library served over a fast Express API with one-click copy and Ctrl+K command lookup.',
+        'Focused on simplicity and aesthetics while providing essential features to streamline the business process.',
       impact:
-        'Shared across a 6-person engineering team, saving hours of repeated setup and onboarding lookups.',
-      tech: ['Node.js', 'Express', 'React', 'CLI'],
-      liveUrl: 'https://example.com/snippet-shelf',
-      repoUrl: 'https://github.com/yourusername/snippet-shelf',
+        'Streamlined the business process such as putting everything in the web app such as online shop, inventory management, and processing of orders.',
+      tech: ['MySQL','Express', 'Node.js', 'React',],
+
     },
     {
-      id: 'habit-journal',
-      category: 'Side Project',
+      id: 'thesis1',
+      category: 'Thesis',
       index: '04',
-      title: 'Quiet Habit Log',
-      year: '2024',
+      title: 'Docutrack : A Hybrid Cryptographically secured Web-Based Framework',
+      year: '2026',
       featured: true,
       summary:
-        'Calm daily habit check-in with printable weekly review cards and gentle streak summaries — zero gamified noise.',
+        'An automated, web-based academic document issuance, verification, and duplication detection system engineered',
       problem:
-        'Aggressive streak notifications create guilt instead of sustainable daily consistency.',
+        'Schoolworks are often being copied by one another, sometimes students just download their friends files and instantly submit.',
       approach:
-        'Focused on calm typography, flexible weekly targets, and a clean print view for analog desk planning.',
+        'Document provenance and non-repudiation are enforced by converting issuance metadata into a deterministic canonical JSON header signed with the instructors private RSA key.',
       impact:
-        'Helped maintain consistent reading, running, and coding routines across 40+ consecutive weeks.',
-      tech: ['React', 'Vite', 'Express', 'Print CSS'],
-      liveUrl: 'https://example.com/quiet-habit-log',
-      repoUrl: 'https://github.com/yourusername/quiet-habit-log',
+        'Addressed the longstanding challenges of document duplication, tampering, and authenticity verification within academic submission systems.',
+      tech: ['Python','FastAPI', 'SQLite', 'React', 'AES-256', 'SHA-256', 'RSA'],
+
     },
+    // {
+    //   id: 'thesis2',
+    //   category: 'School',
+    //   index: '5',
+    //   title: 'SaveMe! Real-Time Vehicular Accident Detection',
+    //   year: '2026',
+    //   featured: true,
+    //   summary:
+    //     'A shopify like e-commerce web app that acts as a online shop and a personal website for a arts and crafts client.',
+    //   problem:
+    //     'Client was using manual encoding through google forms and google sheets and decided to make a website for them.',
+    //   approach:
+    //     'Focused on simplicity and aesthetics while providing essential features to streamline the business process.',
+    //   impact:
+    //     'Streamlined the business process such as putting everything in the web app such as online shop, inventory management, and processing of orders.',
+    //   tech: ['MySQL','Express', 'Node.js', 'React',],
+
+    // },
   ],
 
   // ── 4. Experience ─────────────────────────────────────────────────────────
   experience: [
     {
+      id: 'exp-2',
+      role: 'Systems Developer',
+      company: 'KaTunyings',
+      location: 'Remote • Part-Time',
+      period: 'November 2026 — Present',
+      summary:
+        'Developing custom ERP systems to streamline the business operational proccesses.',
+      highlights: [
+        'Developing an ERP System that is split into modules.',
+        'Improving workflow and modernizing the business process.',
+        'Communicated with different department heads in order to align goals.',
+      ],
+    },
+    {
       id: 'exp-1',
       role: 'Full-Stack Web Developer',
-      company: 'Northstar Digital Studio',
-      location: 'Remote',
-      period: '2024 — Present',
+      company: 'Outboxmedia Powerhouse Corporations',
+      location: 'On-Site • Internship',
+      period: 'April 2026 — November 2026',
       summary:
         'Building responsive client web applications, internal dashboards, and clean Express/Node.js APIs.',
       highlights: [
-        'Architected a reusable React component library that sped up new feature delivery by ~35%.',
-        'Designed RESTful Express services handling form workflows, authentication, and third-party webhooks.',
-        'Improved Lighthouse performance scores from 68 to 97 across flagship client landing pages.',
-      ],
-    },
-    {
-      id: 'exp-2',
-      role: 'Junior Frontend Engineer',
-      company: 'Harborline Labs',
-      location: 'Hybrid',
-      period: '2022 — 2024',
-      summary:
-        'Collaborated with designers and backend engineers to ship accessible SaaS onboarding and reporting flows.',
-      highlights: [
-        'Rebuilt the account settings and billing views in React, reducing support tickets by 22%.',
-        'Implemented keyboard shortcuts, dark mode support, and responsive layouts across desktop and mobile.',
-        'Wrote clear technical documentation and mentored two summer engineering interns.',
-      ],
-    },
-    {
-      id: 'exp-3',
-      role: 'Web Development Intern',
-      company: 'Studio Kestrel',
-      location: 'On-site',
-      period: '2021 — 2022',
-      summary:
-        'Supported rapid prototyping, portfolio websites, and API integrations for small business clients.',
-      highlights: [
-        'Built 5 production client sites with semantic HTML, modern CSS, and lightweight JavaScript.',
-        'Automated image optimization and deployment scripts using Node.js.',
+        'Created multiple registration systems to streamline client events.',
+        'Designed websites that provides a strong and intended goal.',
+        'Participated in client meetings to bridge technical language barriers.',
       ],
     },
   ],
@@ -162,10 +162,24 @@ const profile = {
   education: [
     {
       id: 'edu-1',
-      degree: 'B.S. in Computer Science',
-      school: 'State University of Technology',
-      period: '2018 — 2022',
-      notes: 'Focus on Software Engineering, Human-Computer Interaction, and Web Systems.',
+      degree: 'Bachlor of Science in Computer Science',
+      school: 'FEU Tech Institute of Technology',
+      period: '2020 — 2026',
+      notes: 'Focused on Software Engineering, Algorithms, and Web Systems.',
+    },
+    {
+      id: 'edu-2',
+      degree: 'Senior High School',
+      school: 'Far Eastern University Manila',
+      period: '2018 — 2020',
+      notes: 'Pursued the Science, Technology, Engineering, and Mathematics (STEM Track).',
+    },
+    {
+      id: 'edu-3',
+      degree: 'Preschool to Junior High School',
+      school: 'Philippine School Doha',
+      period: '2007 — 2018',
+      // notes: 'Pursued the Science, Technology, Engineering, and Mathematics (STEM Track).',
     },
   ],
 
@@ -175,25 +189,25 @@ const profile = {
       index: '01',
       category: 'Frontend',
       description: 'Crafting calm, accessible, fast user interfaces.',
-      items: ['React', 'JavaScript (ES6+)', 'TypeScript', 'HTML5 & Semantic Markup', 'Modern CSS', 'Responsive Design', 'Accessibility (a11y)'],
+      items: ['React', 'JavaScript', 'TypeScript', 'HTML5 & Semantic Markup', 'Modern CSS', 'Responsive Design', 'Accessibility', 'Libraries and Frameworks'],
     },
     {
       index: '02',
       category: 'Backend & APIs',
       description: 'Simple, dependable Node.js services and clean contracts.',
-      items: ['Node.js', 'Express.js', 'REST APIs', 'Authentication & JWT', 'SQL Basics', 'Validation & Error Handling'],
+      items: ['Node.js', 'Express.js', 'Java', 'C++', 'Python', 'PHP', 'CRUD', 'Authentication', 'SQL Basics', 'Validation & Error Handling'],
     },
     {
       index: '03',
       category: 'Tools & Workflow',
       description: 'Day-to-day utilities for shipping smoothly.',
-      items: ['Git & GitHub', 'Vite', 'VS Code', 'Linux / CLI', 'Postman', 'Figma Handoff', 'CI/CD Basics'],
+      items: ['Git & GitHub', 'AI Tools', 'VS Code/Antigravity', 'CLI', 'Mailjet', 'Hostinger', 'Gemini', 'Obisidian'],
     },
     {
       index: '04',
       category: 'Core Strengths',
       description: 'How I approach teams, craft, and problem solving.',
-      items: ['UI Simplicity', 'Clear Writing', 'Systems Thinking', 'Rapid Prototyping', 'Code Reviews', 'Self-Directed Learning'],
+      items: ['UI Simplicity', 'Clear Goals', 'Innovative Solutions', 'Rapid Prototyping', 'Code Reviews', 'Modularity'],
     },
   ],
 
@@ -201,39 +215,39 @@ const profile = {
   hobbies: [
     {
       id: 'hobby-1',
-      title: 'Street & Everyday Photography',
-      tag: 'Creative',
-      icon: 'camera',
+      title: 'Gaming',
+      tag: 'Entertainment',
+      icon: 'computer',
       description:
-        'Walking around the city on slow weekends capturing quiet light, architecture, and everyday neighborhood scenes.',
-      current: 'Currently shooting with a 35mm prime',
+        'Playing computer games in my free time to ease the stress.',
+      current: 'Currently rolling on Valorant and Deadlock',
     },
     {
       id: 'hobby-2',
-      title: 'Morning Running & Trails',
-      tag: 'Outdoors',
-      icon: 'compass',
+      title: 'Coding',
+      tag: 'Programming',
+      icon: 'code',
       description:
-        'Easy 5K–10K runs before work to clear my head, plus occasional weekend ridge hikes with friends.',
-      current: 'Training for a steady sub-50min 10K',
+        'Putting my ideas into life whenever by coding when I am motivated.',
+      current: 'Managing clients needs.',
     },
     {
       id: 'hobby-3',
-      title: 'Pour-Over Coffee',
-      tag: 'Craft',
-      icon: 'coffee',
+      title: 'Photography',
+      tag: 'creative',
+      icon: 'Camera',
       description:
-        'Dialing in light-roast single-origin beans with a V60 — part morning ritual, part tiny chemistry experiment.',
-      current: 'Currently brewing washed Ethiopian beans',
+        'Capturing the best moments in life and appreciating the beauty of life.',
+      current: 'Taking pictures of everyday life.',
     },
     {
       id: 'hobby-4',
-      title: 'Reading & Writing Notes',
-      tag: 'Learning',
-      icon: 'book',
+      title: 'Exploring',
+      tag: 'freewill',
+      icon: 'boots',
       description:
-        'Non-fiction on design, biographies, and occasional sci-fi. I keep short book summaries to revisit good ideas.',
-      current: 'Reading "The Design of Everyday Things"',
+        'Exploring and trying out new things in general.',
+      current: 'Trying to learn pickleball.',
     },
   ],
 
@@ -241,8 +255,8 @@ const profile = {
   goals: [
     {
       id: 'goal-1',
-      horizon: 'Now · Short-Term',
-      status: 'In progress',
+      horizon: 'Now · Mid-Term',
+      status: 'Planned',
       title: 'Ship 3 useful open-source utilities',
       description:
         'Release small, well-documented React and Node.js tools that solve real daily workflow friction.',
@@ -253,8 +267,8 @@ const profile = {
     },
     {
       id: 'goal-2',
-      horizon: 'This Year · Mid-Term',
-      status: 'Planned',
+      horizon: 'Now · Short-Term',
+      status: 'In progress',
       title: 'Deepen system design & backend architecture',
       description:
         'Strengthen testing, observability, caching, and database modeling to own larger end-to-end systems.',
@@ -263,18 +277,18 @@ const profile = {
         'Complete automated testing & deployment pipelines',
       ],
     },
-    {
-      id: 'goal-3',
-      horizon: 'Long-Term · Vision',
-      status: 'Ongoing',
-      title: 'Lead product-minded engineering teams',
-      description:
-        'Bridge crisp design sensibility with dependable engineering — building software people genuinely enjoy using.',
-      milestones: [
-        'Mentor junior developers & share practical guides',
-        'Stay curious and keep shipping small personal projects',
-      ],
-    },
+    // {
+    //   id: 'goal-3',
+    //   horizon: 'Long-Term · Vision',
+    //   status: 'Ongoing',
+    //   title: 'Lead product-minded engineering teams',
+    //   description:
+    //     'Bridge crisp design sensibility with dependable engineering — building software people genuinely enjoy using.',
+    //   milestones: [
+    //     'Mentor junior developers & share practical guides',
+    //     'Stay curious and keep shipping small personal projects',
+    //   ],
+    // },
   ],
 
   // ── 9. Closing Callout & Footer ───────────────────────────────────────────
@@ -282,7 +296,7 @@ const profile = {
     eyebrow: 'Looking ahead',
     heading: "Let's build something clear and useful.",
     description:
-      'Whether you are hiring for a thoughtful developer, collaborating on a side project, or just want to trade notes — my inbox is always open.',
+      'Whether you are hiring for a thoughtful developer, need a web app developed, my inbox is always open.',
     buttonLabel: 'View printable résumé',
   },
 
