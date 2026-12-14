@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import fs from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import profile from '../config/profile.js';
@@ -168,30 +169,26 @@ app.post('/api/contact', async (req, res) => {
 
 /**
  * Serve built React client in production if client/dist exists
+ * (Synchronous setup avoids top-level await so LiteSpeed lsnode.js can load ESM cleanly)
  */
-async function setupStaticServing() {
-  try {
-    await fs.access(path.join(CLIENT_DIST, 'index.html'));
-    app.use(express.static(CLIENT_DIST));
-    app.use((req, res, next) => {
-      if (req.method === 'GET' && !req.path.startsWith('/api')) {
-        return res.sendFile(path.join(CLIENT_DIST, 'index.html'));
-      }
-      return next();
+if (existsSync(path.join(CLIENT_DIST, 'index.html'))) {
+  app.use(express.static(CLIENT_DIST));
+  app.use((req, res, next) => {
+    if (req.method === 'GET' && !req.path.startsWith('/api')) {
+      return res.sendFile(path.join(CLIENT_DIST, 'index.html'));
+    }
+    return next();
+  });
+} else {
+  // In development, Vite serves the React frontend on port 5173
+  app.get('/', (_req, res) => {
+    res.json({
+      message: 'Personal Website Express API is running.',
+      endpoints: ['/api/health', '/api/profile', '/api/search?q=react', 'POST /api/contact'],
+      frontendDevUrl: 'http://localhost:5173',
     });
-  } catch {
-    // In development, Vite serves the React frontend on port 5173
-    app.get('/', (_req, res) => {
-      res.json({
-        message: 'Personal Website Express API is running.',
-        endpoints: ['/api/health', '/api/profile', '/api/search?q=react', 'POST /api/contact'],
-        frontendDevUrl: 'http://localhost:5173',
-      });
-    });
-  }
+  });
 }
-
-await setupStaticServing();
 
 app.listen(PORT, () => {
   console.log(`[API] Express server listening on http://localhost:${PORT}`);
