@@ -1,0 +1,21 @@
+{
+  "name": "my-personal-website",
+  "version": "1.0.0",
+  "description": "Minimalist personal portfolio & résumé website built with the ERN stack (Express, React, Node.js).",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c gray,cyan \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch --watch-path=server --watch-path=config server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && npm --prefix client install"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
