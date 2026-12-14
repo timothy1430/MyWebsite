@@ -11,25 +11,25 @@
 const profile = {
   // ── 1. Basics & Hero ──────────────────────────────────────────────────────
   basics: {
-    name: 'Alex Rivera',
-    firstName: 'Alex',
-    handle: '@alexrivera',
-    greeting: "Hey, I'm Alex.",
-    headlineLines: ['I build thoughtful web', 'software and tools.'],
+    name: 'Timothy Capulong',
+    firstName: 'Timothy',
+    handle: '@atemmmc_',
+    greeting: "Hey, I'm Timothy.",
+    headlineLines: ['I build custom web apps', 'software and tools.'],
     bio: 'Software developer focused on clean interfaces, reliable Node.js backends, and practical products. I care about simplicity, fast experiences, and learning something useful every week.',
     roles: ['Developer', 'Builder', 'Lifelong Learner'],
     location: 'Manila, PH',
     availability: 'Open to full-time roles & select collaborations',
-    email: 'hello@alexrivera.dev',
-    website: 'alexrivera.dev',
+    email: 'temcapulong@gmail.com',
+    website: 'atem.com',
     primaryCta: 'See my work',
     secondaryCta: 'Say hello',
   },
 
   // ── 2. Social & External Links ────────────────────────────────────────────
   socials: [
-    { label: 'GitHub', href: 'https://github.com/yourusername', handle: 'github.com/yourusername' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/in/yourusername', handle: 'linkedin.com/in/yourusername' },
+    { label: 'GitHub', href: 'https://github.com/timothy1430', handle: 'github.com/timothy1430' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/timothy-capulong-324289404/', handle: 'linkedin.com/in/timothy-capulong-324289404/' },
     { label: 'X / Twitter', href: 'https://x.com/yourusername', handle: '@yourusername' },
   ],
 
